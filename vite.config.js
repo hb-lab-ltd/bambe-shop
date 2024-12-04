@@ -8,6 +8,4 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 3000, // This exposes the server to your local network
   },
-})
-
- 
+});
